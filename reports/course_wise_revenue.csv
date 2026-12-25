@@ -1,0 +1,61 @@
+CourseID,Total_Revenue,Total_transactions,Average_Amount,CourseName
+CR00050,85416.6,174,490.9,Computer Vision
+CR00012,84410.16,173,487.92,Business Strategy
+CR00001,77453.92,164,472.28,Python Basics
+CR00049,67728.13,163,415.51,Deep Learning
+CR00034,59139,150,394.26,Data Encryption
+CR00039,57900.57,167,346.71,Project Planning
+CR00025,57517.44,192,299.57,Statistical Analysis
+CR00040,57070.26,174,327.99,Leadership in Projects
+CR00038,54132.38,158,342.61,Risk Management
+CR00011,49229.02,151,326.02,Entrepreneurship 101
+CR00015,47888.4,168,285.05,Leadership Essentials
+CR00006,43113.72,156,276.37,Graphic Design Basics
+CR00046,34734,140,248.1,AI for Beginners
+CR00056,31433.72,148,212.39,Google Ads Mastery
+CR00057,24827.6,140,177.34,SEO for E-commerce
+CR00024,19534.88,166,117.68,Big Data Analytics
+CR00044,19165.44,161,119.04,Personal Finance
+CR00047,14871.94,166,89.59,Natural Language Processing
+CR00055,10202.96,178,57.32,Full-Stack Web Development
+CR00041,8940.76,166,53.86,Financial Accounting
+CR00051,6479.19,171,37.89,HTML & CSS
+CR00028,133.38,171,0.78,Deep Learning
+CR00009,0,155,0,Web Design Fundamentals
+CR00010,0,180,0,3D Modeling
+CR00004,0,154,0,Advanced Python
+CR00003,0,173,0,C++ for Beginners
+CR00002,0,149,0,Java Programming
+CR00005,0,166,0,Full Stack Development
+CR00027,0,152,0,Neural Networks
+CR00026,0,172,0,Intro to Machine Learning
+CR00022,0,177,0,Data Visualization
+CR00023,0,185,0,Machine Learning Fundamentals
+CR00021,0,196,0,Data Analysis with Python
+CR00018,0,163,0,Social Media Marketing
+CR00019,0,177,0,Content Marketing
+CR00020,0,155,0,Email Marketing
+CR00016,0,153,0,Digital Marketing
+CR00014,0,171,0,Sales Mastery
+CR00013,0,170,0,Finance for Startups
+CR00017,0,158,0,SEO Mastery
+CR00008,0,158,0,Photoshop Mastery
+CR00007,0,178,0,UI/UX Design
+CR00031,0,160,0,Network Security
+CR00029,0,155,0,Natural Language Processing
+CR00043,0,182,0,Corporate Finance
+CR00042,0,183,0,Investment Strategies
+CR00037,0,153,0,Scrum Essentials
+CR00030,0,169,0,Reinforcement Learning
+CR00032,0,163,0,Ethical Hacking
+CR00033,0,167,0,Cybersecurity Fundamentals
+CR00035,0,179,0,Cyber Threat Intelligence
+CR00036,0,177,0,Agile Project Management
+CR00052,0,154,0,JavaScript Mastery
+CR00048,0,186,0,AI Ethics
+CR00045,0,172,0,Financial Modeling
+CR00054,0,178,0,Backend Development with Node.js
+CR00053,0,163,0,React for Beginners
+CR00058,0,194,0,Social Media Strategy
+CR00059,0,161,0,Affiliate Marketing
+CR00060,0,165,0,Content Creation
