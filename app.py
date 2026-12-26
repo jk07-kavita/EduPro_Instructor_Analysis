@@ -102,7 +102,7 @@ elif section == "Revenue Analysis":
 
     course_revenue = transactions.groupby("CourseID")["Amount"].sum().reset_index()
 
-    course_revenue = course_revenue.merge(courses[["CourseId","CourseName"]],on="CourseID",how="left")
+    course_revenue = course_revenue.merge(courses[["CourseID","CourseName"]],on="CourseID",how="left")
 
     st.subheader("Course-wise revenue")
     st.bar_chart(course_revenue.set_index("CourseName")["Amount"])
